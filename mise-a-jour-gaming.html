@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b18">
+<title>Mise à jour — Gaming News</title>
+<style>
+:root{--bg:#080a16;--panel:#11152a;--panel2:#171d38;--text:#f4f6ff;--muted:#a6afd0;--cyan:#32e6ff;--pink:#ff4fd8;--purple:#8b5cff;--line:#283052}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#1b1644 0,transparent 38%),radial-gradient(ellipse at 90% 15%,#102d48 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{max-width:1120px;margin:auto;padding:28px 22px 10px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px}.logo{font-weight:900;letter-spacing:1px;font-size:15px}.logo span{color:var(--cyan);text-shadow:0 0 16px #32e6ff88}.live{font-size:11px;color:#8fffd0;border:1px solid #277e66;border-radius:30px;padding:7px 11px;background:#102a29}
+.hero{padding:52px 0 34px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,8vw,78px);line-height:.98;margin:14px 0 16px;letter-spacing:-3px}.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 25px #32e6ff66}.hero p{color:var(--muted);max-width:620px;line-height:1.7;margin:0}
+main{max-width:1120px;margin:auto;padding:10px 22px 60px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 28px}.btn{border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--text);background:var(--panel);font-weight:750;text-decoration:none;cursor:pointer}.btn.primary{background:linear-gradient(100deg,#13bcd7,#8b5cff);border:0;color:#06101c;box-shadow:0 0 24px #32e6ff33}.btn:hover{transform:translateY(-1px);filter:brightness(1.12)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.filter{padding:9px 14px;border:1px solid var(--line);border-radius:30px;color:var(--muted);background:#0d1122;cursor:pointer;font-weight:700}.filter.active{color:#06101c;background:var(--cyan);border-color:var(--cyan)}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin:32px 0 14px;gap:12px}.section-title h2{margin:0;font-size:22px}.section-title small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{background:linear-gradient(145deg,#151a33,#0e1225);border:1px solid var(--line);border-radius:18px;padding:20px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--accent,var(--cyan));box-shadow:0 0 15px var(--accent,var(--cyan))}.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:12px}.tag{border-radius:30px;padding:5px 9px;font-weight:800;font-size:10px;letter-spacing:.7px;background:#162b3c;color:var(--cyan)}.tag.roblox{background:#301b36;color:#ff8ce8}.card h3{margin:14px 0 9px;font-size:20px}.card p{color:#c0c7e0;line-height:1.6;margin:0 0 12px;font-size:14px}.card ul{margin:8px 0 14px;padding-left:19px;color:#dce1f6;font-size:14px;line-height:1.7}.source{font-size:12px;color:var(--cyan);text-decoration:none}.source:hover{text-decoration:underline}
+.note{margin-top:22px;border:1px solid #594d86;background:#17142b;border-radius:14px;padding:15px 17px;color:#c8c4e6;font-size:13px;line-height:1.6}.note strong{color:#fff}.empty{display:none;color:var(--muted);padding:25px;text-align:center;border:1px dashed var(--line);border-radius:14px}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.linkbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--text)}.linkbox b{display:block;margin-bottom:6px}.linkbox span{font-size:12px;color:var(--muted)}
+footer{max-width:1120px;margin:auto;padding:0 22px 30px;color:#737d9f;font-size:12px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.links{grid-template-columns:1fr}.hero{padding:42px 0 24px}.hero h1{letter-spacing:-2px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="logo">MISE <span>À JOUR</span> // GAMING</div><div class="live">● ACTUALITÉS GAMING</div></div>
+ <div class="hero">
+  <div class="eyebrow">ROBLOX × FORTNITE</div>
+  <h1>LES NOUVEAUTÉS<br><em>EN DIRECT.</em></h1>
+  <p>Les dernières mises à jour, les changements importants et les nouveautés à découvrir dans tes jeux préférés. Simple, clair et sans rumeurs présentées comme des faits.</p>
+ </div>
+</header>
+<main>
+ <div class="actions">
+  <button class="btn primary" onclick="window.open('https://devforum.roblox.com/c/updates/45/l/latest','_blank')">Vérifier les actus Roblox ↗</button>
+  <button class="btn" onclick="window.open('https://www.fortnite.com/news','_blank')">Vérifier les actus Fortnite ↗</button>
+ </div>
+ <div class="section-title"><h2>Dernières infos</h2><small>Mise à jour de la page : 27 novembre 2026</small></div>
+ <div class="filters">
+  <button class="filter active" data-filter="all">Tout voir</button>
+  <button class="filter" data-filter="fortnite">🚌 Fortnite</button>
+  <button class="filter" data-filter="roblox">🟥 Roblox</button>
+ </div>
+ <div class="grid" id="cards">
+  <article class="card" data-game="fortnite" style="--accent:#32e6ff">
+   <div class="meta"><span class="tag">FORTNITE</span><span>24 novembre 2026</span><span>• Version 43.11</span></div>
+   <h3>La mise à jour 43.11 est arrivée</h3>
+   <p>Epic a effectué une maintenance pour déployer la version 43.11. Les serveurs sont ensuite revenus en service.</p>
+   <ul><li>Aucune note officielle détaillée des changements de gameplay n'a été publiée dans la source consultée.</li><li>Ne pas confondre la maintenance avec l'annonce de nouvelles armes ou d'un changement de carte.</li></ul>
+   <a class="source" href="https://status.epicgames.com/?lang=fr" target="_blank" rel="noopener">Source officielle : état des services Epic ↗</a>
+  </article>
+  <article class="card" data-game="fortnite" style="--accent:#32e6ff">
+   <div class="meta"><span class="tag">FORTNITE</span><span>12 novembre 2026</span><span>• Version 43.10</span></div>
+   <h3>Nouveautés de la version 43.10</h3>
+   <p>Cette version apporte surtout des nouveautés pour la création d'expériences Fortnite.</p>
+   <ul><li>Nouvelle île exemple « Shadows of the Abbey » dans UEFN.</li><li>Fonctionnalités expérimentales pour les caméras et la perception des entités.</li><li>API expérimentale Loot Pool pour créer des tables de butin personnalisées.</li><li>Possibilité de rédiger et programmer des publications dans les communautés Fortnite.</li></ul>
+   <a class="source" href="https://dev.epicgames.com/documentation/en-us/fortnite/43-10-fortnite-ecosystem-updates-and-release-notes" target="_blank" rel="noopener">Notes de version Epic ↗</a>
+  </article>
+  <article class="card" data-game="roblox" style="--accent:#ff4fd8">
+   <div class="meta"><span class="tag roblox">ROBLOX</span><span>26 novembre 2026</span><span>• Créateurs</span></div>
+   <h3>Essais gratuits pour les Pass</h3>
+   <p>Roblox a annoncé une fonctionnalité d'essai gratuit pour les Pass. Elle concerne les créateurs et la façon dont ils peuvent proposer leurs Pass aux joueurs.</p>
+   <ul><li>Nouvelle option d'essai gratuit annoncée.</li><li>Consulte l'annonce pour connaître les conditions et le déploiement.</li></ul>
+   <a class="source" href="https://devforum.roblox.com/c/updates/45/l/latest" target="_blank" rel="noopener">Annonce sur le forum officiel Roblox ↗</a>
+  </article>
+  <article class="card" data-game="roblox" style="--accent:#ff4fd8">
+   <div class="meta"><span class="tag roblox">ROBLOX</span><span>26 novembre 2026</span><span>• Sécurité</span></div>
+   <h3>Améliorations de la modération entre jeux</h3>
+   <p>Roblox a publié des améliorations liées à la modération des joueurs entre différentes expériences.</p>
+   <ul><li>Changements annoncés autour des listes de modération partagées.</li><li>Annonce principalement destinée à expliquer les outils et règles aux créateurs.</li></ul>
+   <a class="source" href="https://devforum.roblox.com/c/updates/45/l/latest" target="_blank" rel="noopener">Dernières annonces Roblox ↗</a>
+  </article>
+ </div>
+ <div class="empty" id="empty">Aucune actualité dans cette catégorie.</div>
+ <div class="note"><strong>À savoir :</strong> cette première version est un site vitrine avec les dernières informations vérifiées au 27 novembre 2026. Il ne se met pas encore à jour tout seul en arrière-plan. Les boutons ouvrent les sources officielles pour vérifier les annonces les plus récentes. Pour une actualisation automatique fiable, il faudra ensuite connecter le site à un petit service de flux/API et l'héberger en ligne.</div>
+ <div class="section-title"><h2>Sources officielles</h2><small>Pour ne rien manquer</small></div>
+ <div class="links">
+  <a class="linkbox" href="https://devforum.roblox.com/c/updates/45/l/latest" target="_blank" rel="noopener"><b>🟥 Roblox</b><span>Forum des mises à jour</span></a>
+  <a class="linkbox" href="https://www.fortnite.com/news" target="_blank" rel="noopener"><b>🚌 Fortnite</b><span>Actualités Epic Games</span></a>
+  <a class="linkbox" href="https://status.epicgames.com/?lang=fr" target="_blank" rel="noopener"><b>🟢 Serveurs Epic</b><span>État des services Fortnite</span></a>
+ </div>
+</main>
+<footer>MISE À JOUR — Site fan non officiel. Roblox et Fortnite sont des marques de leurs propriétaires respectifs. Les informations peuvent évoluer.</footer>
+<script>
+const buttons=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('.card')], empty=document.getElementById('empty');
+buttons.forEach(btn=>btn.addEventListener('click',()=>{
+ buttons.forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+ let shown=0;cards.forEach(card=>{const ok=btn.dataset.filter==='all'||card.dataset.game===btn.dataset.filter;card.style.display=ok?'block':'none';if(ok)shown++});
+ empty.style.display=shown?'none':'block';
+}));
+</script>
+</body></html>
